@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .section-heading {
+    @apply font-heading text-2xl md:text-3xl text-graphite-900 font-bold;
+  }
+  .section-subheading {
+    @apply font-body text-gray-500 mt-2 max-w-2xl;
+  }
+  .btn-primary {
+    @apply inline-block font-heading font-bold text-sm bg-mccoy-400 text-graphite-900 px-7 py-3 hover:bg-mccoy-500 transition-colors uppercase tracking-wide;
+  }
+  .btn-outline {
+    @apply inline-block font-heading font-bold text-sm border-2 border-mccoy-400 text-mccoy-400 px-7 py-3 hover:bg-mccoy-400 hover:text-graphite-900 transition-colors uppercase tracking-wide;
+  }
+}
